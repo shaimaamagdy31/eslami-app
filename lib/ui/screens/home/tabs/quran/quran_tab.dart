@@ -3,6 +3,7 @@ import 'package:eslami_app/model/sura_model.dart';
 import 'package:eslami_app/ui/screens/home/tabs/quran/widgets/most_recently_item.dart';
 import 'package:eslami_app/ui/screens/home/tabs/quran/widgets/sura_item.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../cores/utils/assets_manager.dart';
