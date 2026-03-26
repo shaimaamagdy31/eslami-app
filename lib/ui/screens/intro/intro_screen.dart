@@ -1,5 +1,6 @@
 import 'package:eslami_app/cores/utils/colors_manager.dart';
 import 'package:eslami_app/model/intro_data_model.dart';
+import 'package:eslami_app/ui/screens/home/screen/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
@@ -52,7 +53,6 @@ class _IntroScreenState extends State<IntroScreen> {
     AssetsManager.introImage4,
     AssetsManager.introImage5,
   ];
-
   void nextPage() {
     if (currentPage < listImages.length - 1) {
       currentPage++;
@@ -63,7 +63,6 @@ class _IntroScreenState extends State<IntroScreen> {
       );
     }
   }
-
   void prevPage() {
     if (currentPage > 0) {
       currentPage--;
@@ -74,10 +73,6 @@ class _IntroScreenState extends State<IntroScreen> {
       );
     }
   }
-
-
-
-
   @override
   Widget build(BuildContext context) {
     double screenWidth = MediaQuery.of(context).size.width;
@@ -144,18 +139,24 @@ class _IntroScreenState extends State<IntroScreen> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  TextButton(
-                    onPressed: () {
-                      setState(() {
-                        prevPage();
-                      });
-                    },
-                    child: Text(
-                      "Back",
-                      style: TextStyle(
-                        color: ColorManager.gold,
-                        fontSize: 16,
-                        fontWeight: FontWeight.w700,
+                  Visibility(
+                    visible: isVisible,
+                    maintainAnimation: true,
+                    maintainSize: true,
+                    maintainState: true,
+                    child: TextButton(
+                      onPressed: () {
+                        setState(() {
+                          prevPage();
+                        });
+                      },
+                      child:Text(
+                        "Back",
+                        style: TextStyle(
+                          color: ColorManager.gold,
+                          fontSize: 16,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ),
                   ),
@@ -168,6 +169,20 @@ class _IntroScreenState extends State<IntroScreen> {
                         dotColor: Colors.white30
                       ),
                       count: 5),
+                  (currentPage==listIntro.length-1)?
+                  TextButton(
+                    onPressed: () {
+                      Navigator.of(context).pushReplacementNamed(HomeScreen.routeName);
+                    },
+                    child: Text(
+                      "Finish",
+                      style: TextStyle(
+                        color: ColorManager.gold,
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ):
                   TextButton(
                     onPressed: () {
                       setState(() {
@@ -182,7 +197,8 @@ class _IntroScreenState extends State<IntroScreen> {
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                  ),
+                  )
+
                 ],
               ),
             ],

@@ -26,7 +26,13 @@ static const String introImage5="assets/images/intro_image_5.png";
 static const String sebhaBackground="assets/images/sebha_background.png";
 static const String sebhaBody="assets/images/sebha_body.png";
 static const String sebhaHeader="assets/images/sebha_header.png";
-
+static const String hadethBackground="assets/images/ahadeth-background.png";
+static const String mosqueImage="assets/images/Mosque-02 2.png";
+static const String leftCornerImageHadeth="assets/images/left_corner.png";
+static const String rightCornerImageHadeth="assets/images/right_corner.png";
+static const String hadethCardBackground="assets/images/HadithCardBackGround 1.png";
+static const String imgSplashScreen="assets/images/splash_icon_android12.png";
+static const String brandingSplashScreen="assets/images/branding.png";
 
 
 

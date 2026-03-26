@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_svg: ^2.2.3
   smooth_page_indicator: ^2.0.1
+  flutter_native_splash: ^2.4.7
 
 dev_dependencies:
   flutter_test:
@@ -62,6 +63,8 @@ flutter:
 
   assets:
      - assets/images/
+     - assets/Hadeeth/
+     - assets/Suras/
 
 
   # An image asset can refer to one or more resolution-specific "variants", see
